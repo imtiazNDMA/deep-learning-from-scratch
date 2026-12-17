@@ -54,8 +54,8 @@ Nothing hides behind a library until you have written it yourself. By the end yo
 You need [uv](https://docs.astral.sh/uv/). It installs Python 3.12 and the pinned packages into a local `.venv`.
 
 ```bash
-git clone <this-repository-url>
-cd <repository-folder>
+git clone https://github.com/imtiazNDMA/deep-learning-from-scratch.git
+cd deep-learning-from-scratch
 uv sync
 uv run jupyter lab
 ```
